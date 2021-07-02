@@ -1,3 +1,3 @@
 Welcome to the python-scripts wiki!
 
-[test](www.google.com)
+[test](https://www.google.com)
